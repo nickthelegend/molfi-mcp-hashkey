@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+cache/
+broadcast/
+build_evm/*/0.zkey
+*.ptau
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
